@@ -721,6 +721,7 @@ if not args.upgrade:
 install.extend([
     'USERMODS/ZJW0003.jcl',
     'USERMODS/JLM0003.jcl',
+    'USERMODS/RRKF020.jcl',
     'TOOLS/RAKFCUST.jcl',
     'AUX/VTOC/vtoc.jcl',
     'AUX/CDSCB.jcl',
